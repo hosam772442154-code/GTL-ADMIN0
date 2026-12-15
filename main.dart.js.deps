@@ -1731,6 +1731,7 @@ file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/core/theme/desktop_responsive
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/core/theme/desktop_theme.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/core/utils/saudi_time.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/admin/data/desktop_admin_data.dart
+file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/applicants/presentation/new_applicants_screen.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/audit/presentation/audit_log_screen.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/audit/services/audit_service.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/auth/data/desktop_auth_service.dart
@@ -1741,6 +1742,8 @@ file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/auth/presentation/de
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/auth/presentation/desktop_login_screen.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/auth/presentation/splash_screen.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/dashboard/presentation/desktop_dashboard_screen.dart
+file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/documents/domain/expiring_document.dart
+file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/documents/presentation/expiring_documents_screen.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/employees/data/employee_lookup_codes.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/employees/data/employee_repository.dart
 file:///C:/Users/Elite/Desktop/GTL/gtl_desktop/lib/features/employees/data/excel_employee_parser.dart
